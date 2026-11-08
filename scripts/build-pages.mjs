@@ -50,7 +50,7 @@ await writeFile(
 );
 await writeFile(
   path.join(target, "next.config.mjs"),
-  `export default {output:'export',outputFileTracingRoot:process.cwd(),basePath:'/saas-boilerplate',trailingSlash:true,images:{unoptimized:true}};`,
+  `export default {output:'export',outputFileTracingRoot:process.cwd(),basePath:'/saas-website',trailingSlash:true,images:{unoptimized:true}};`,
 );
 const result = spawnSync(
   process.execPath,
